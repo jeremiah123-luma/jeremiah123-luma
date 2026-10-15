@@ -1,6 +1,6 @@
 ### Jeremiah Sleman
 
-First-year computer science student at NJIT. I design and build small tools that fix a real problem in my own day, then clean them up so anyone can read the code.
+First-year computer science student at NJIT. I design and build small tools that fix real problems I have, then work to clean them up so anyone can read and use the projects I build.
 
 | Project | What it does | Built with |
 |---|---|---|
