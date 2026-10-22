@@ -5,7 +5,7 @@ First-year computer science student at NJIT. I design and build small tools that
 | Project | What it does | Built with |
 |---|---|---|
 | [Command Center](https://github.com/jeremiah123-luma/command-center) | One screen for my Canvas deadlines, Google Calendar, Gmail, live commute time, and Spotify. I use it every day. | Cloudflare Workers, JavaScript, Python, GitHub Actions |
-| [Scout](https://github.com/jeremiah123-luma/scout) | An internship radar: scores new postings against what I'm looking for, alerts my phone, and preps a tailored resume. In development. | Python, GitHub Actions, Cloudflare Workers + KV, ntfy |
+| [Scout](https://github.com/jeremiah123-luma/scout) | An internship radar for college students in tech: rules out postings you can't apply to, ranks the rest, alerts your phone, and preps a tailored resume. Live and open to students: [sign up here](https://scout-dashboard.jeremysleman.workers.dev/hello). | Python, GitHub Actions, Cloudflare Workers + KV, ntfy |
 | [Nod](https://github.com/jeremiah123-luma/nod) | Hands-free Mac control with a webcam, for people who can't use a mouse. The more experimental one. | Python, MediaPipe, OpenCV |
 
 
